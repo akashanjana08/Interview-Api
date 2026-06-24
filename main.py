@@ -6,7 +6,7 @@ def create_app() -> FastAPI:
     app = FastAPI(title="Interview Backend APP", version="1.0.0")
     app.include_router(router_api, prefix="/api/v1")
 
-    @app.get("/health", tags=["Health"])
+    @app.get("/", tags=["Health"])
     async def health_check()-> dict[str, str]:
         """
         Health check endpoint to verify if the application is running.

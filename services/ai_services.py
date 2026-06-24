@@ -33,7 +33,7 @@ Output JSON format:
 }}
 
 Rules:
-1. Generate 2-3 interview questions.
+1. Generate 5 interview questions.
 2. Questions should go from easy to hard.
 3. Questions must be based only on:
    - Job title
